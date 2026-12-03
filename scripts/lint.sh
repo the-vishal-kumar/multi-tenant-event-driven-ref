@@ -15,7 +15,9 @@ echo "--- terraform validate"
 tf init -backend=false -input=false >/dev/null
 tf validate
 echo "--- tflint"
-docker run --rm -u "$U" -e HOME=/tmp -v "$PWD/$TF":/data -w /data --entrypoint sh \
+# tflint --init downloads the AWS ruleset from the GitHub API; pass GITHUB_TOKEN
+# when set (CI) so shared runners do not hit the unauthenticated rate limit.
+docker run --rm -u "$U" -e HOME=/tmp -e GITHUB_TOKEN -v "$PWD/$TF":/data -w /data --entrypoint sh \
   ghcr.io/terraform-linters/tflint:v0.55.1 -c 'tflint --init >/dev/null && tflint --format compact'
 echo "--- checkov"
 docker run --rm -u "$U" -e HOME=/tmp -v "$PWD/$TF":/tf -w /tf \
