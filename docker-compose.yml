@@ -33,7 +33,7 @@ services:
       retries: 30
 
   localstack:
-    image: localstack/localstack:4.4.0
+    image: localstack/localstack:4.14.0
     environment:
       SERVICES: sqs
       SQS_ENDPOINT_STRATEGY: path
@@ -46,7 +46,7 @@ services:
       retries: 40
 
   jaeger:
-    image: jaegertracing/all-in-one:1.62.0
+    image: jaegertracing/all-in-one:1.76.0
     environment:
       COLLECTOR_OTLP_ENABLED: "true"
       MEMORY_MAX_TRACES: "20000" # in-memory store; bounded so load tests don't eat the host's RAM
