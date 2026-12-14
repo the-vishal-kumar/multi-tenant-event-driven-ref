@@ -9,7 +9,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 U="$(id -u):$(id -g)"
-GO_IMAGE=golang:1.27.4-bookworm # keep in step with worker/Dockerfile
+GO_IMAGE=golang:1.27.5-bookworm # keep in step with worker/Dockerfile
 
 echo "--- npm audit (api)"
 docker run --rm -u "$U" -e HOME=/tmp -v "$PWD/api":/src:ro -w /src node:22-alpine \
