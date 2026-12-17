@@ -18,21 +18,21 @@
     "demo": "tsx scripts/demo.ts"
   },
   "dependencies": {
-    "@aws-sdk/client-sqs": "^3.1181.0",
+    "@aws-sdk/client-sqs": "^3.1190.0",
     "@opentelemetry/api": "^1.10.0",
-    "@opentelemetry/exporter-trace-otlp-http": "^0.301.2",
-    "@opentelemetry/instrumentation-http": "^0.301.2",
-    "@opentelemetry/instrumentation-pg": "^0.78.0",
-    "@opentelemetry/sdk-node": "^0.301.2",
-    "fastify": "^5.12.8",
-    "jose": "^6.2.19",
+    "@opentelemetry/exporter-trace-otlp-http": "^0.302.0",
+    "@opentelemetry/instrumentation-http": "^0.302.0",
+    "@opentelemetry/instrumentation-pg": "^0.79.1",
+    "@opentelemetry/sdk-node": "^0.302.0",
+    "fastify": "^5.12.9",
+    "jose": "^6.3.1",
     "pg": "^8.23.1"
   },
   "devDependencies": {
     "@opentelemetry/core": "^3.1.1",
     "@types/node": "^22.20.5",
     "@types/pg": "^8.23.1",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
   }
